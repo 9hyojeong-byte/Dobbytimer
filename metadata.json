@@ -1,0 +1,6 @@
+{
+  "name": "퇴근요정 - 40시간 퇴근 계산기",
+  "description": "복사한 근무 데이터를 붙여넣어 오늘 퇴근 시간을 자동으로 계산해주는 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
